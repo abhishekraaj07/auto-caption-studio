@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #090a0d;
+    color: #f3f4f6;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes capcutPop {
+  0% {
+    opacity: 0.4;
+    transform: translateY(6px) scale(0.72);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.14);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes capcutBounce {
+  0% {
+    opacity: 0.3;
+    transform: scale(0.6);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.24);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+.animate-capcut-pop {
+  animation: capcutPop 150ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-capcut-bounce {
+  animation: capcutBounce 170ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Custom thin scrollbar for studio panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111318;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2e39;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f4554;
+}
