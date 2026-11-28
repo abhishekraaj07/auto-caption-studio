@@ -7,13 +7,14 @@
 4. Do **NOT** initialize with README, `.gitignore`, or license (they already exist locally)
 5. Click **Create repository**
 
-## 2. Push Local Code to GitHub (PowerShell)
+## 2. Initialize, Commit & Push to GitHub (PowerShell)
 Run these commands in PowerShell:
 
 ```powershell
 cd d:\YT\auto-caption-studio
-git status
-git branch -M main
+git init -b main
+git add .
+git commit -m "Initial commit: ClipType CapCut-Style Auto Caption Studio"
 git remote add origin https://github.com/abhishekraaj07/auto-caption-studio.git
 git push -u origin main
 ```
